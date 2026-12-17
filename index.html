@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Personal portfolio of a Pan Pacific University student: UI/UX design, web development and brand identity.">
+<title>Personal Page | Pan Pacific University Student Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="jerstyl.css">
+</head>
+<body>
+<a class="skip" href="#about">Skip to content</a>
+
+<!-- Navigation -->
+<header class="navbar" id="navbar">
+  <nav class="container nav-container" aria-label="Main navigation">
+    <a class="logo" href="#home" aria-label="Pan Pacific University Student Personal Page - home">
+  <span class="logo-mark" aria-hidden="true">PU</span>
+  <span class="logo-text">Pan Pacific University Student Personal Page</span>
+</a>
+
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#portfolio">Portfolio</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+</header>
+<div class="mobile-menu" id="mobileMenu">
+  <ul class="mobile-nav-links">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#portfolio">Portfolio</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</div>
+
+<main>
+  <!-- Hero -->
+  <section id="home" class="hero">
+    <div class="shapes" aria-hidden="true">
+      <div class="shape shape-1"></div><div class="shape shape-2"></div><div class="shape shape-3"></div>
+      <div class="shape-4"></div><div class="shape-5"></div>
+    </div>
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-subtitle">Computer Fundamentals and Programming</div>
+        <h1>Engineering the Circuits of Tomorrow
+ beautiful experiences</h1>
+        <p class="subtitle">I craft digital experiences that captivate, engage and inspire through thoughtful design and innovative solutions.</p>
+        <a href="#portfolio" class="btn btn-primary">Explore my work</a>
+      </div>
+    </div>
+    <div class="hero-wave" aria-hidden="true">
+      <svg viewBox="0 0 1440 70" preserveAspectRatio="none"><path d="M0,40 C240,80 480,0 720,30 C960,60 1200,70 1440,20 L1440,70 L0,70 Z" fill="#eef1f9"/></svg>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="about">
+    <div class="container">
+      <h2 class="section-title">About me</h2>
+      <div class="about-content">
+  <div class="about-image">
+    <img src="C:\Users\micko\OneDrive\Documents\PORTFOLIO\edw.jpg.jpg" alt="Portrait of Edwin Manuel S. Caluza Jr.">
+  </div>
+
+        <div class="about-text">
+          <h3>Mamaw magmahal, pero nasaktan.</h3>
+          <p>I'm Edwin Manuel S. Caluza Jr., a BSEE-1A student from Panpacific University. I am someone who believes that every experience, whether good or bad, has something valuable to teach. I may have experienced pain along the way, but I continue to grow, learn, and move forward with a stronger mindset.</p>
+          <p>As an aspiring electrical engineer, I am passionate about learning how things work, exploring new technologies, and understanding how science and innovation can make a difference in people's lives. I believe that success comes not only from knowledge and skills but also from patience, determination, and the willingness to improve.</p>
+          <p>Beyond academics, I enjoy discovering new ideas, challenging myself, and finding inspiration in everyday experiences. I may not have everything figured out yet, but I am determined to create my own path, overcome challenges, and become someone I can be proud of.
+</p>
+          <ul class="skills" style="list-style:none;padding:0" aria-label="Skills">
+            <li class="skill-tag">UI/UX Design</li>
+            <li class="skill-tag">Web Development</li>
+            <li class="skill-tag">Brand Identity</li>
+            <li class="skill-tag">Motion Graphics</li>
+            <li class="skill-tag">Prototyping</li>
+            <li class="skill-tag">Design Systems</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio -->
+  <!-- Portfolio -->
+  <section id="portfolio" class="portfolio">
+    <div class="container">
+      <h2 class="section-title">Featured work</h2>
+      <p class="section-intro">A selection of projects across web development, brand identity and interface design.</p>
+
+      <div class="filter-bar" role="group" aria-label="Filter projects by type">
+        <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" class="filter-btn" data-filter="web" aria-pressed="false">Web</button>
+        <button type="button" class="filter-btn" data-filter="design" aria-pressed="false">Design</button>
+        <button type="button" class="filter-btn" data-filter="mobile" aria-pressed="false">Mobile</button>
+      </div>
+
+      <div class="portfolio-grid">
+        <article class="portfolio-item" data-category="web">
+          <div class="portfolio-image">
+            <span class="card-badge">Web</span>
+            <span class="portfolio-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/><path d="M2 3h3l2.4 12.2a1 1 0 0 0 1 .8h9.2a1 1 0 0 0 1-.8L20 7H6"/></svg></span>
+          </div>
+          <div class="portfolio-content">
+            <h4>E-commerce Platform</h4>
+            <p>A modern, responsive e-commerce solution focused on user experience and conversion. Built with scalability and performance in mind.</p>
+            <ul class="portfolio-tech" style="list-style:none;padding:0"><li class="tech-tag">React</li><li class="tech-tag">Node.js</li><li class="tech-tag">MongoDB</li><li class="tech-tag">Stripe</li></ul>
+            <a class="card-link" href="#" aria-label="View E-commerce Platform project">View project
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="portfolio-item" data-category="design">
+          <div class="portfolio-image">
+            <span class="card-badge">Design</span>
+            <span class="portfolio-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 1 0 0 18c1.2 0 1.6-.8 1.3-1.7-.4-1.1.2-2.3 1.5-2.3H17a4 4 0 0 0 4-4c0-5-4-10-9-10z"/><circle cx="7.5" cy="11" r="1"/><circle cx="10" cy="7" r="1"/><circle cx="15" cy="7.5" r="1"/></svg></span>
+          </div>
+          <div class="portfolio-content">
+            <h4>Brand Identity System</h4>
+            <p>A complete visual identity redesign for a tech startup, including logo, guidelines and digital assets, for a cohesive brand across every touchpoint.</p>
+            <ul class="portfolio-tech" style="list-style:none;padding:0"><li class="tech-tag">Illustrator</li><li class="tech-tag">Photoshop</li><li class="tech-tag">Figma</li><li class="tech-tag">After Effects</li></ul>
+            <a class="card-link" href="#" aria-label="View Brand Identity System project">View project
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="portfolio-item" data-category="mobile">
+          <div class="portfolio-image">
+            <span class="card-badge">Mobile</span>
+            <span class="portfolio-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg></span>
+          </div>
+          <div class="portfolio-content">
+            <h4>Mobile App Design</h4>
+            <p>An intuitive interface for a fitness tracking app, focused on accessibility and engagement through gamification.</p>
+            <ul class="portfolio-tech" style="list-style:none;padding:0"><li class="tech-tag">Figma</li><li class="tech-tag">Principle</li><li class="tech-tag">React Native</li><li class="tech-tag">Lottie</li></ul>
+            <a class="card-link" href="#" aria-label="View Mobile App Design project">View project
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="portfolio-item" data-category="web">
+          <div class="portfolio-image">
+            <span class="card-badge">Web</span>
+            <span class="portfolio-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span>
+          </div>
+          <div class="portfolio-content">
+            <h4>Dashboard Interface</h4>
+            <p>A clean, functional dashboard for a data analytics platform, with complex information architecture and real-time visualization.</p>
+            <ul class="portfolio-tech" style="list-style:none;padding:0"><li class="tech-tag">Vue.js</li><li class="tech-tag">D3.js</li><li class="tech-tag">SCSS</li><li class="tech-tag">Chart.js</li></ul>
+            <a class="card-link" href="#" aria-label="View Dashboard Interface project">View project
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="portfolio-item" data-category="web">
+          <div class="portfolio-image">
+            <span class="card-badge">Web</span>
+            <span class="portfolio-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18"/></svg></span>
+          </div>
+          <div class="portfolio-content">
+            <h4>Marketing Website</h4>
+            <p>A modern marketing site with interactive animations and optimized conversion funnels, built for performance and SEO.</p>
+            <ul class="portfolio-tech" style="list-style:none;padding:0"><li class="tech-tag">Next.js</li><li class="tech-tag">Framer Motion</li><li class="tech-tag">Tailwind CSS</li><li class="tech-tag">Vercel</li></ul>
+            <a class="card-link" href="#" aria-label="View Marketing Website project">View project
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="portfolio-item" data-category="web">
+          <div class="portfolio-image">
+            <span class="card-badge">Web</span>
+            <span class="portfolio-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="1.6"/><path d="m21 16-5-5-8 8"/></svg></span>
+          </div>
+          <div class="portfolio-content">
+            <h4>Creative Portfolio</h4>
+            <p>An artistic portfolio site with immersive galleries, smooth transitions and creative storytelling for a digital artist.</p>
+            <ul class="portfolio-tech" style="list-style:none;padding:0"><li class="tech-tag">React</li><li class="tech-tag">Three.js</li><li class="tech-tag">GSAP</li><li class="tech-tag">WebGL</li></ul>
+            <a class="card-link" href="#" aria-label="View Creative Portfolio project">View project
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+  <!-- Contact -->
+  <section id="contact" class="contact">
+    <div class="shape-c" aria-hidden="true"></div>
+    <div class="container">
+      <div class="contact-content">
+        <h2 class="section-title">Let's work together</h2>
+        <p>Ready to bring your vision to life? Let's discuss how we can create something amazing together. I'm always excited to take on new challenges and collaborate on innovative projects.</p>
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" placeholder="Your full name" autocomplete="name" required>
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="your.email@example.com" autocomplete="email" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="What's this about?" required>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="6" placeholder="Tell me about your project..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Send message</button>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="container footer-content">
+    <div>&copy; 2025 WST 249 Page 2</div>
+    <div><a href="#home">Back to top</a></div>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var toggle = document.getElementById('menuToggle');
+  var menu = document.getElementById('mobileMenu');
+  function setMenu(open) {
+    menu.classList.toggle('open', open);
+    toggle.setAttribute('aria-expanded', open);
+    toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+  }
+  toggle.addEventListener('click', function () { setMenu(!menu.classList.contains('open')); });
+  menu.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', function () { setMenu(false); }); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') setMenu(false); });
+
+  // Highlight the current section in the nav
+  var links = document.querySelectorAll('.nav-links a');
+  var sections = Array.prototype.map.call(links, function (l) { return document.querySelector(l.getAttribute('href')); });
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) {
+          links.forEach(function (l) { l.classList.toggle('active', l.getAttribute('href') === '#' + en.target.id); });
+        }
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    sections.forEach(function (s) { if (s) io.observe(s); });
+  }
+
+  // Contact form validation and confirmation
+  var form = document.getElementById('contactForm');
+  var status = document.getElementById('formStatus');
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (!form.checkValidity()) {
+      status.textContent = 'Please complete every field with a valid email address.';
+      form.querySelector(':invalid').focus();
+      return;
+    }
+    status.textContent = 'Thanks, your message is ready to send. Connect this form to an email service to deliver it.';
+    form.reset();
+  });
+})();
+</script>
+</body>
+</html>
